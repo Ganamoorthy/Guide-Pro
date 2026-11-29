@@ -1,0 +1,296 @@
+{
+  "uuid": "5cef96dd9c20e378a4560c1eabe3364b",
+  "path": "Offline/Creative design project Guide Pro",
+  "name": "Creative design project Guide Pro",
+  "content": "",
+  "created_at": "2024-12-04 23:19:30",
+  "updated_at": "2024-12-26 10:00:51",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "9bd7b09ed7a915cb37e48a5732773bb3",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "96bf297437a74597bc58c3a6f8e75bae": 1,
+        "86b41d7479bb4c5fad2ebcab359cfb90": 1,
+        "d3521fe90c004c74b2f15b4738daeaed": 1,
+        "ec386df1315945cbb1e6db6446d00248": 1,
+        "fdb79600680e40e2b8c653bafb9b57c0": 1,
+        "85b53c957b6a4023935147b26662afe9": 1,
+        "fc309ab7d7374a1dbc741a581cec19c8": 3
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "No.52Section side by side battery box",
+          1,
+          "BAT-TH_BC2AA",
+          "BT1",
+          {
+            "Manufacturer Part": "五号2节并列电池盒",
+            "Manufacturer": "国产",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5404"
+          }
+        ],
+        [
+          "FSR-2212",
+          1,
+          "BUZ-TH_BD22.0-P10.00_BUZZER_PIEZO_HX-2212",
+          "BUZZER1",
+          {
+            "Manufacturer Part": "FSR-2212",
+            "Manufacturer": "FUET(福声科技)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41410572"
+          }
+        ],
+        [
+          "0.96 Inch Yellow and Blue I2C IIC Serial 128X64 OLED Display Module",
+          1,
+          "OLED_128X64",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "AdaFruit",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DOIT ESP32 DEVKIT ESP-WROOM-32 CP2102 WIFI BLUETOOTH ESP8266 COPY",
+          1,
+          "DOIT-ESP32-DEVKIT-V1",
+          "U2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "Ali Express",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "INMP441 MICROPHONE",
+          1,
+          "MICROPHONE INMP441",
+          "U3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "ebay",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "LED-ORANGE",
+          1,
+          "LED-TH_BD3.0-P2.54-RD",
+          "U4",
+          {
+            "Manufacturer Part": "XYC-PT3E850AC-L1",
+            "Manufacturer": "NEWOPTO(鑫永诚光电)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6081238"
+          }
+        ],
+        [
+          "LED-GREEN",
+          1,
+          "LED-TH_BD3.0-P2.54-RD",
+          "U5",
+          {
+            "Manufacturer Part": "XYC-PT3E850AC-L1",
+            "Manufacturer": "NEWOPTO(鑫永诚光电)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6081238"
+          }
+        ],
+        [
+          "L78S05CV",
+          1,
+          "TO-220-3_L10.0-W4.5-P2.54-L",
+          "U7",
+          {
+            "Manufacturer Part": "L78S05CV",
+            "Manufacturer": "ST(意法半导体)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C33043"
+          }
+        ],
+        [
+          "LED-RED",
+          1,
+          "LED-TH_BD3.0-P2.54-RD",
+          "U8",
+          {
+            "Manufacturer Part": "XYC-PT3E850AC-L1",
+            "Manufacturer": "NEWOPTO(鑫永诚光电)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6081238"
+          }
+        ]
+      ],
+      "updateTime": 1735123191,
+      "createTime": 1733334573,
+      "histories": [],
+      "created_at": "2024-12-04 23:19:33",
+      "updated_at": "2024-12-25 16:09:51"
+    },
+    {
+      "uuid": "51034219e2ca1814371bf1f356154de3",
+      "puuid": "5cef96dd9c20e378a4560c1eabe3364b",
+      "title": "PCB_Creative design project Guide Pro",
+      "filename": "PCB_Creative design project Guide Pro.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "6920fdb4cb1b4a6bb19cf453f49913fe": 3,
+        "5e2f759182744b0f8fe36fb75e936084": 1,
+        "45060129b6484d40a1b6c893b14d9c1e": 1,
+        "5875d88325294436a00e22a5c879ba40": 1,
+        "82b682598fa24a26af8d3ec7b1f9903d": 1,
+        "3fba0a46b03a4628be720c7a4092e1db": 1,
+        "948e610cffd14df79f04c73832b1409b": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "No.52Section side by side battery box",
+          1,
+          "BAT-TH_BC2AA",
+          "BT1",
+          {
+            "Manufacturer Part": "五号2节并列电池盒",
+            "Manufacturer": "国产",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5404"
+          }
+        ],
+        [
+          "FSR-2212",
+          1,
+          "BUZ-TH_BD22.0-P10.00_BUZZER_PIEZO_HX-2212",
+          "BUZZER1",
+          {
+            "Manufacturer Part": "FSR-2212",
+            "Manufacturer": "FUET(福声科技)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41410572"
+          }
+        ],
+        [
+          "0.96 Inch Yellow and Blue I2C IIC Serial 128X64 OLED Display Module",
+          1,
+          "OLED_128X64",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "AdaFruit",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DOIT ESP32 DEVKIT ESP-WROOM-32 CP2102 WIFI BLUETOOTH ESP8266 COPY",
+          1,
+          "DOIT-ESP32-DEVKIT-V1",
+          "U2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "Ali Express",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "INMP441 MICROPHONE",
+          1,
+          "MICROPHONE INMP441",
+          "U3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "ebay",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "32LED-RED",
+          1,
+          "LED-TH_L5..8-W5.6-P2.54_32LED-RED",
+          "U4",
+          {
+            "Manufacturer Part": "32LED-RED",
+            "Manufacturer": "Grayhill",
+            "Supplier": "LCSC",
+            "Supplier Part": "C3306983"
+          }
+        ],
+        [
+          "32LED-ORANGE",
+          1,
+          "LED-TH_L5..8-W5.6-P2.54_32LED-RED",
+          "U5",
+          {
+            "Manufacturer Part": "32LED-RED",
+            "Manufacturer": "Grayhill",
+            "Supplier": "LCSC",
+            "Supplier Part": "C3306983"
+          }
+        ],
+        [
+          "32LED-GREEN",
+          1,
+          "LED-TH_L5..8-W5.6-P2.54_32LED-RED",
+          "U6",
+          {
+            "Manufacturer Part": "32LED-RED",
+            "Manufacturer": "Grayhill",
+            "Supplier": "LCSC",
+            "Supplier Part": "C3306983"
+          }
+        ],
+        [
+          "L78S05CV",
+          1,
+          "TO-220-3_L10.0-W4.5-P2.54-L",
+          "U7",
+          {
+            "Manufacturer Part": "L78S05CV",
+            "Manufacturer": "ST(意法半导体)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C33043"
+          }
+        ]
+      ],
+      "updateTime": 1735187451,
+      "createTime": 1734018565,
+      "histories": [],
+      "created_at": "2024-12-12 21:19:25",
+      "updated_at": "2024-12-26 10:00:51"
+    }
+  ],
+  "sort": [],
+  "title": "Creative design project Guide Pro",
+  "foldername": "Creative design project Guide Pro",
+  "schfilename": "Creative design project Guide Pro.json",
+  "schfilemtime": 1735123191337
+}
