@@ -529,7 +529,7 @@ PlatformIO manages the required framework packages and external library dependen
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR-GITHUB-REPOSITORY-URL>
+git clone [<YOUR-GITHUB-REPOSITORY-URL>](https://github.com/Ganamoorthy/Guide-Pro.git)
 ```
 
 ### Step 2: Open the Firmware Project
